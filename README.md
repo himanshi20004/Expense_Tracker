@@ -2,6 +2,8 @@
 
 A simple full-stack Personal Expense Tracker built with **FastAPI**, **SQLModel**, **SQLite**, and a lightweight **HTML/JavaScript** frontend.
 
+**Live Demo:** https://expense-tracker-api-le50.onrender.com/
+
 ![Personal Expense Tracker](screenshot.png)
 
 ## Features
